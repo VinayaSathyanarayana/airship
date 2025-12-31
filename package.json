@@ -14,7 +14,7 @@
     "eslint-plugin-react": "^7.21.4",
     "eslint-config-semistandard": "^15.0.1",
     "eslint-plugin-standard": "^4.0.1",
-    "lerna": "^3.20.2"
+    "lerna": "^9.0.3"
   },
   "scripts": {
     "build:api": "lerna exec --scope @carto/airship-api npm run build",
